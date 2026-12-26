@@ -1,5 +1,7 @@
 # rxjs-mongodb
 
+> **This package is no longer maintained.** It won't receive fixes, including security fixes.
+
 It's the proper way to get a MongoDB Client as an Observable. 
 
 ## Motivation
